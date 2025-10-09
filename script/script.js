@@ -7,6 +7,8 @@ var hamburgerIcon = document.querySelector(".hamburger-icon");
 var closeIcon = document.querySelector(".close-icon");
 var swimmingPopup = document.querySelector(".swimming-popup");
 var swimmingPoolHighlight = document.querySelector(".swimmingpoolhighlight");
+var popupcloseIcon = document.querySelector(".popup-close-icon");
+
 
 
 closeIcon.style.display = "none";
@@ -33,4 +35,7 @@ swimmingPopup.style.display = "none";
 swimmingPoolHighlight.addEventListener("click", function () {
     swimmingPopup.style.display = "flex";
 
- })
+})
+ popupcloseIcon.addEventListener("click", function () {
+    swimmingPopup.style.display = "none";
+})
