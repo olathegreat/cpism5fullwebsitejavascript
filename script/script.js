@@ -69,7 +69,7 @@ var testimonialImg = document.querySelector(".testimonial-img");
 var testimonialText = document.querySelector(".testimonial-content");
 var testimonialButtonLeft = document.querySelector(".testimonial-button-left");
 var testimonialButtonRight = document.querySelector(".testimonial-button-right");
-var testimonialsWrapper = document.querySelector("testimonials-wrapper");
+var testimonialsWrapper = document.querySelector(".testimonials-wrapper");
 
 
 fetch("https://dummyjson.com/comments")
@@ -101,16 +101,14 @@ fetch("https://dummyjson.com/comments")
             <p class="testimonial-content">${comment.body}</p>
           `;
 
-          testimonialsWrapper.appendChild(card);
+                testimonialsWrapper.appendChild(card);
+            
         });
-          console.log(arrayOfComments);
-
-
-        
+          console.log(arrayOfComments);   
       }).catch(err => console.error("Error:", err));
 
 
-
+   
 testimonialButtonLeft.addEventListener('click', function () {
     
     alert("clicked");

@@ -395,6 +395,10 @@ iframe{
 .testimonials-wrapper{
   display: flex;
   gap: 32px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
 
 }
 .testimonial-section h2{
