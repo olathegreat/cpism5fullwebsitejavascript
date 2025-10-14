@@ -432,7 +432,12 @@ iframe{
   color: white;
   padding: 16px 32px;
   border-radius: 10px;
+
   width: 200px;
+}
+
+.testimonial-name{
+  text-wrap: nowrap;
 }
 .testimonial-upper-right{
   background-color: rgb(255, 255, 255);
@@ -472,6 +477,16 @@ iframe{
   height: 60%;
 }
 
+@media screen and  (max-width: 1240px) and (min-width: 901px){
+    .highlight{
+      height: fit-content !important;
+      padding: 20px 40px;
+    }
+    .highlights{
+      align-items: start;
+    }
+}
+
 @media screen and (max-width: 900px) {
    nav .nav-links{
     display:none;
@@ -504,6 +519,12 @@ iframe{
         width: 90%;
         height: 50%;
     }
+
+    .testimonial-section .testimonial-card{
+  width: 80%;
+  margin: auto;
+ 
+}
 
     
 }
